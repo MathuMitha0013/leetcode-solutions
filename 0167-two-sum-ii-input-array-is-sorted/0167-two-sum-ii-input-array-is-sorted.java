@@ -11,7 +11,7 @@ class Solution {
                 right -- ;
             }
             else{
-                left --;
+                left ++;
             }
         }
         return new int[] {} ;
