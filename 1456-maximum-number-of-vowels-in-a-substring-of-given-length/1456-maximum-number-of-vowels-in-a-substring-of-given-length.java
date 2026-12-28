@@ -3,7 +3,7 @@ class Solution {
         int count = 0  ;
         int maxcount = 0;
         
-        //First WIndow 
+        //First Window 
 
         for (int i = 0 ;i < k ;i++){
             int ch = s.charAt(i);
